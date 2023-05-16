@@ -38,7 +38,7 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
   - all resources are dedicated to the OS, so it runs with no issue
        
 - Cons:
-  - Could potentially overwrite original OS data if dual boot is not done carefully. **Thoroughly read the documentation if this is your desired route!!!** 
+  - Could potentially overwrite original OS data if dual boot is not done carefully. **Thoroughly read the documentation if this is your desired route!!!** [Windows Dual Boot Tutorial](https://help.ubuntu.com/community/WindowsDualBoot)
 
 I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project for the reasons stated above.  
 
