@@ -11,14 +11,24 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
 ## Pros and Cons of Each Method
 ### I. Using a VM
 - Pros:
+  - No risk of overwriting original OS data
        
 - Cons:
-       -
+  - Uses significant software resources, impacting performance of both virtual environment and OS
+  
+*Installation Tutorial:* [Using Ubuntu with VirtualBox Virtual Machine](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview)
+
 ### II. Using WSL
-     - Pros:
-       -
-     - Cons:
-       - 
+- Pros:
+  - Full Functionality of Ubuntu Command Line
+       
+- Cons:
+  - Distros are all headless, meaning there is no GNOME desktop environment or GUI for any apps.
+    - GUI functionality is slowly being added by Microsoft
+  - Only available for Microsoft Windows 10 / 11 computers
+  - Can't interface with device peripherals natively
+    - Microsoft is also working on integrating this to WSL
+    
 ### III. Dual Booting
      - Pros:
        -
@@ -28,6 +38,6 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
 I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project.  
   
 ### Tutorials For Each Installation Method
-1. [Using Ubuntu with VirtualBox Virtual Machine](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview)
+1. 
 2. [Installing and Using Ubuntu With WSL2](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
 3. [Installing Ubuntu from a USB Stick (Dual Booting) ](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview)
