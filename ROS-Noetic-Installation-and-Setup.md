@@ -18,6 +18,23 @@ Catkin should be installed by default with ROS Noetic. However, the command line
 
     sudo pip3 install -U catkin_tools
 
+### Creating a Catkin Workspace
+Catkin looks for packages to build in a specific environment called a workspace. All the packages will be downloaded here to then be installed.
+
+First you must source ROS to be able to use catkin:
+
+    source /opt/ros/noetic/setup.bash
+
+You can create  the workspace with the following commands (you can replace catkin_ws with whatever name you wish for your workspace):
+
+    mkdir -p ~/catkin_ws/src 
+
+This will create the workspace and its source folder in your home folder. You can also use Nautilus, Ubuntu's file explorer, to create it.  
+Now it needs to be made into a workspace by running catkin_make 
+   
+    cd ~/catkin_ws/
+    catkin_make
+
 ### More Info on Catkin:
 1. [Conceptual Overview]()
 2.
