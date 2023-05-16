@@ -32,10 +32,13 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
 ### III. Dual Booting
 *Installation Tutorial:* [Installing Ubuntu from a USB Stick (Dual Booting) ](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview)
 - Pros:
-  - No risk of overwriting original OS data
+  - Has complete desktop environment
+  - Can use GUI applications
+  - Native support for use of peripherals - including built-in mic and USB ports for interfacing with the arm
+  - all resources are dedicated to the OS, so it runs with no issue
        
 - Cons:
-  - Could potentially overwrite original OS data
+  - Could potentially overwrite original OS data if dual boot is not done carefully. **Thoroughly read the documentation if this is your desired route!!!** 
 
 I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project for the reasons stated above.  
 
