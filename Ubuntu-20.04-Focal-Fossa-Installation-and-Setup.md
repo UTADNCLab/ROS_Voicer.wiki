@@ -11,12 +11,12 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
 *Installation Tutorial:* [Using Ubuntu with VirtualBox Virtual Machine](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview)
 - Pros:
   - No risk of overwriting original OS data
+  - Ubuntu is "Quarantined" since it is being emulated
+  - Can use device peripherals
        
 - Cons:
   - Uses significant software resources, impacting performance of both virtual environment and OS
   
-
-
 ### II. Using WSL
 *Installation Tutorial:* [Installing and Using Ubuntu With WSL2](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
 - Pros:
@@ -31,10 +31,15 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
     
 ### III. Dual Booting
 *Installation Tutorial:* [Installing Ubuntu from a USB Stick (Dual Booting) ](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview)
-     - Pros:
-       -
-     - Cons:
-       -
-  
-I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project.  
+- Pros:
+  - No risk of overwriting original OS data
+       
+- Cons:
+  - Could potentially overwrite original OS data
+
+I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project for the reasons stated above.  
+
+Once you have Ubuntu installed, you are ready to install the other packages needed for the project. See our next page 
+[ROS Noetic Installation and Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/ROS-Noetic-Installation-and-Setup)
+for installing ROS, its dependencies, and the packages necessary to control the arm with voice commands.
   
