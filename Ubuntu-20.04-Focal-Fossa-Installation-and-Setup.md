@@ -10,9 +10,9 @@ There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual m
 
 ## Pros and Cons of Each Method
 ### I. Using a VM
--Pros:
-       -
--Cons:
+- Pros:
+       
+- Cons:
        -
 ### II. Using WSL
      - Pros:
