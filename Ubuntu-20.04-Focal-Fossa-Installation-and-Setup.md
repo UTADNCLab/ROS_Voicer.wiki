@@ -1,4 +1,5 @@
 # Why Ubuntu?
+![0921cb27d5604b464218a64ae88a3f43c7b7371a_2_690x345](https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/778b83e8-6503-4f4f-bb73-d983f5f7f803)
 
 The Robot Operating System (ROS) is a set of software libraries and tools that are used in robotics applications, and this project relies on it to function. ROS can be installed on either Linux distributions or Windows 10/11, however it is more compatible with Linux since it was originally developed to be used with it. For that reason, I chose Ubuntu as my OS of choice. ROS development has been overhauled in a new version known as ROS2. All the software needed for this project runs on ROS1, so I chose the latest, most stable version of ROS1 for this project: ROS Noetic Ninjemys. Therefore, I needed the Linux distro it was specifically designed for: Ubuntu 20.04 Focal Fossa. I went with this version because the other ROS1 distros have reached end-of-life, and ROS2 is still too new to have any significant support, documentation, and available packages.  
   
