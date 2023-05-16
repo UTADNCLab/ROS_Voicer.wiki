@@ -6,8 +6,15 @@ The Robot Operating System (ROS) is a set of software libraries and tools that a
 
 There are several ways to use a Ubuntu distro. You can use Ubuntu in a virtual machine, use a WSL installation for Linux(Windows only) , or dual-boot Linux and the pre-installed OS.  
   
-I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project.
 
+
+### Pros and Cons of Each Method
+1. **Using a VM**
+2. **Using WSL**
+3. **Dual Booting**
+  
+I chose to dual boot. It is potentially risky and I had attempted the other options before, but it has by far given me the best experience for this project.  
+  
 ### Tutorials For Each Installation Method
 1. [Using Ubuntu with VirtualBox Virtual Machine](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview)
 2. [Installing and Using Ubuntu With WSL2](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
