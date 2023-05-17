@@ -1,9 +1,5 @@
 # The Arbotix-M Robocontroller
 
-<div align="center">
-    <img src="https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/d53c57b9-9fc3-4643-ac23-96406ffa6ba3">
-</div>
-
 Turtlebot 2i's ship with the ArbotiX-M Robocontroller board created by Vanadium Labs. This is the board primarily responsible for the control and management of the turtlebot's robotic arm. They are compatible with a wide array of servos, like the Dynamixel AX-12 servos that make up the Pincher. Programming them is fairly simple, as they are Arduino adjacent, so we can flash its firmware onto it with the Arduino IDE.
 
 ## Arbotix-M Hardware Setup
@@ -26,6 +22,14 @@ The board can be powered either from the power supply or the USB connection; it 
 </div>
 
 <figcaption align = "center"><b>(Pink) the VIN/USB Header Pins. Make sure the jumper is placed over the VIN pin.(Red) The Servo inputs. The 12 V barrel connector is visible; the white ports are the Dynamixel connectors.</b></figcaption>
+
+### 2. Dynamixel Servos
+
+
+
+
+
+
 
 
 
