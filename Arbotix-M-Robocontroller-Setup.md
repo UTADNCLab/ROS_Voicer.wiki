@@ -16,14 +16,14 @@ All of the documentation pages from Trossen Robotics regarding the ArbotiX-M see
 
 <div align="center">
     <img src="https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/27fa68df-0f1e-4fd0-85be-df847a1a03d7">
-</div>\
+</div>
 
 The board can be powered either from the power supply or the USB connection; it has some header pins that dictate where the board is receiving power from. To make sure the servos are getting enough power, change the jumpers from "USB" to "VIN". 
 
 
 <div align="center">
     <img src="https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/41d43cbe-8e3c-4325-b0e5-9c0db60638b2">
-</div>\
+</div>
 
 <figcaption align = "center"><b>(Pink) the VIN/USB Header Pins. Make sure the jumper is placed over the VIN pin.(Red) The Servo inputs. The 12 V barrel connector is visible; the white ports are the Dynamixel connectors.</b></figcaption>
 
