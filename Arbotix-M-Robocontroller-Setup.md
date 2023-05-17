@@ -25,7 +25,7 @@ The board can be powered either from the power supply or the USB connection; it 
     <img src="https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/41d43cbe-8e3c-4325-b0e5-9c0db60638b2">
 </div>\
 
-<figcaption align = "center"><b>(Pink) the VIN/USB Header Pins. Make sure the jumper is placed over the VIN pin.</b></figcaption>
+<figcaption align = "center"><b>(Pink) the VIN/USB Header Pins. Make sure the jumper is placed over the VIN pin.(Red) The Servo inputs. The 12 V barrel connector is visible; the white ports are the Dynamixel connectors.</b></figcaption>
 
 
 
