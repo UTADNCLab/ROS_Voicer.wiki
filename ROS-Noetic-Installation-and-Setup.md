@@ -1,8 +1,6 @@
-
+<p align="center">
 ![ros-noetic-ninjemys](https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/b62ddc68-1ade-4e84-bf1a-bf6bc032c09e)
-
-***
-
+<p>
 # ROS Noetic Installation
 
 ROS has made great and thorough installation tutorials for their distributions in their wiki. I used them to install ROS; they are the best resource for installation. I opted for the full desktop installation of ROS Noetic since it includes some useful packages that we'd otherwise have to search for and install later.
