@@ -8,7 +8,7 @@
 2. [ROS Noetic Installation and Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/ROS-Noetic-Installation-and-Setup)
 
 ## II. Setting Up the Robot Arm
-1. [Arbotix-M Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Arbotix-M-Setup)
+1. [Arbotix-M Robocontroller Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Arbotix-M-Robocontroller-Setup)
 2. [Pincher Arm Mk3 Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Pincher-Arm-Mk3-Setup)
 
 ## III. Python Code
