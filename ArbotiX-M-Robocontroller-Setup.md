@@ -25,13 +25,17 @@ The board can be powered either from the power supply or the USB connection; it 
 
 ### 2. Flashing Firmware
 
-The board is compatible with the Arduino IDE so we shall use that to flash the firmware on it.
+The board is compatible with the Arduino IDE so we shall use that to flash the firmware on it. Download and install Arduino IDE before moving on.
 
 [Arduino IDE Download Page](https://www.arduino.cc/en/software)
 
-The website Nootrix and it's creator, Noury Bouraqadi, a university professor at IMT Nord Europe, have archived a library with several sketches, the arduino programs that are flashed onto its boards with Arduino IDE ending in .ino. They will allow us to troubleshoot Arduino IDE issues, as well as prepare it to interact with ROS.
+The website Nootrix and it's creator, Noury Bouraqadi, a university professor at IMT Nord Europe, have archived a library with several sketches, the arduino programs that are flashed onto its boards with Arduino IDE ending in ".ino". They will allow us to troubleshoot Arduino IDE issues, as well as prepare it to interact with ROS.
 
-For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips onto the rail labeled FTDI on the board. the USB can be connected directly to your computer.
+You can clone the repository [ArbotiX-M](https://github.com/bouraqadi/ArbotiX-M) by Prof. Bouraqadi to obtain all the sketches and the hardware description of the board. 
+
+Navigate to your desired folder and use the command:
+
+For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips onto the rail labeled FTDI on the board. Connect the FTDI side on the board, and to your computer. 
 
 
 ### 3. Flashing Firmware
