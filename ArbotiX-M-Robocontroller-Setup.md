@@ -42,13 +42,17 @@ This will clone the repository to the folder. Then, copy and paste the contents 
 **Tip: You can edit the location of your sketches folder under File &rarr; Preferences under the settings tab.
 Here you can choose the sketchbook path in the box labelled "Sketchbook Location:"**
 
-After this, your 
+After this, the repo should be recognized in the sketches folder. This will contain the sketches we need as well as the hardware description for the board.
 
 For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips onto the rail labeled FTDI on the board. Connect the FTDI side on the board, and to your computer. 
 
 ### III. Flashing Firmware
 
 Arduino programs are known as **sketches** in Arduino IDE. These sketches have the extension .ino and are the programs that are flashed onto Arduino boards. However, not every board is compatible by default. The ArbotiX-M is compatible with Arduino IDE, but is not a true Arduino board, so we must add the hardware description. 
+
+Go to **Tools &rarr; Board &rarr; Arbotix-Std** to select the ArbotiX-M hardware description.
+
+
 
 
 
