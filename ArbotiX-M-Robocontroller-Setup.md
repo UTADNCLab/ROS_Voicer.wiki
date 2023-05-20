@@ -39,8 +39,10 @@ Navigate to your desired folder and use the command:
 
 This will clone the repository to the folder. Then, copy and paste the contents of the repo to your Arduino IDE's **Sketches** folder.
 
-**Tip:** You can edit the location of your sketches folder under File-->Preferences under the settings tab.
-Here you can choose the sketchbook path in the box labelled "Sketchbook Location:"
+**Tip: You can edit the location of your sketches folder under File-->Preferences under the settings tab.
+Here you can choose the sketchbook path in the box labelled "Sketchbook Location:"**
+
+After this, your 
 
 For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips onto the rail labeled FTDI on the board. Connect the FTDI side on the board, and to your computer. 
 
