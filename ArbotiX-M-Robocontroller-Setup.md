@@ -6,7 +6,7 @@ Turtlebot 2i's ship with the ArbotiX-M Robocontroller board created by Vanadium 
 
 All of the documentation pages from Trossen Robotics regarding the ArbotiX-M seem to be down for good, and manufacturing of the ArbotiX-M is also discontinued. As a result, there are several things I learned about the ArbotiX-M, either by scouring the internet for secondhand tutorials or trial and error:
 
-### 1. The Power Supply 
+### I. The Power Supply 
 
  The Dynamixel servos require a 12V DC power supply. The Turtlebot 2i's Kobuki mobile base has a built-in 12V, 5A DC port that can power the board from it's battery. It has a 2 pin Molex P/N female port.  A standalone DC power supply with similar specs can do the job as well.
 
@@ -23,7 +23,7 @@ The board can be powered either from the power supply or the USB connection; it 
 
 <figcaption align = "center"><b>(Pink) the VIN/USB Header Pins. Make sure the jumper is placed over the VIN pin.(Red) The Servo inputs. The 12 V barrel connector is visible; the white ports are the Dynamixel connectors.</b></figcaption>
 
-### 2. Flashing Firmware
+### II. Preparing Arduino IDE for the ArbotiX-M
 
 The board is compatible with the Arduino IDE so we shall use that to flash the firmware on it. Download and install Arduino IDE before moving on.
 
@@ -35,11 +35,18 @@ You can clone the repository [ArbotiX-M](https://github.com/bouraqadi/ArbotiX-M)
 
 Navigate to your desired folder and use the command:
 
+    git clone https://github.com/bouraqadi/ArbotiX-M
+
+This will clone the repository to the folder. Then, copy and paste the contents of the repo to your Arduino IDE's **Sketches** folder.
+
+**Tip:** You can edit the location of your sketches folder under File-->Preferences under the settings tab.
+Here you can choose the sketchbook path in the box labelled "Sketchbook Location:"
+
 For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips onto the rail labeled FTDI on the board. Connect the FTDI side on the board, and to your computer. 
 
+### III. Flashing Firmware
 
-### 3. Flashing Firmware
-
+Arduino programs are known as **sketches** in Arduino IDE. These sketches have the extension .ino and are the programs that are flashed onto Arduino boards. However, not every board is compatible by default. The ArbotiX-M is compatible with Arduino IDE, but is not a true Arduino board, so we must add the hardware description. 
 
 
 
