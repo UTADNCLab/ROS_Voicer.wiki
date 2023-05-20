@@ -39,7 +39,7 @@ Navigate to your desired folder and use the command:
 
 This will clone the repository to the folder. Then, copy and paste the contents of the repo to your Arduino IDE's **Sketches** folder.
 
-**Tip: You can edit the location of your sketches folder under File-->Preferences under the settings tab.
+**Tip: You can edit the location of your sketches folder under File &rarr; Preferences under the settings tab.
 Here you can choose the sketchbook path in the box labelled "Sketchbook Location:"**
 
 After this, your 
