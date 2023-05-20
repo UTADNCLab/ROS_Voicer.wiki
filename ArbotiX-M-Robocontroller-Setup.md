@@ -51,6 +51,14 @@ For communications, the ArbotiX-M ships with a USB-to-FTDI connector that slips 
 Arduino programs are known as **sketches** in Arduino IDE. These sketches have the extension .ino and are the programs that are flashed onto Arduino boards. However, not every board is compatible by default. The ArbotiX-M is compatible with Arduino IDE, but is not a true Arduino board, so we must add the hardware description. 
 
 Go to **Tools &rarr; Board &rarr; Arbotix-Std** to select the ArbotiX-M hardware description.
+Next, go to **Tools &rarr; Port** and select the USB port for the arm's connection.
+
+By default in Ubuntu it is **/dev/ttyUSB0**. It can vary in Windows but it will always be in the format **COM#**. Open your device manager to make sure.
+
+Once both are set up, go to **File &rarr; Sketchbook &rarr; Sketches &rarr; ROS **. It should bring up the sketch and its necessary header files.
+
+
+
 
 
 
