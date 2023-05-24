@@ -57,6 +57,8 @@ By default in Ubuntu it is **/dev/ttyUSB0**. It can vary in Windows but it will 
 
 Once both are set up, go to **File &rarr; Sketchbook &rarr; Sketches &rarr; ROS **. It should bring up the sketch and its necessary header files.
 
+Flash that on there and your ArbotiX-M should be ready to go!
+
 
 
 
