@@ -2,6 +2,7 @@
 
 1. [Home Page](https://github.com/UTADNCLab/ROS_Voicer/wiki)  
 2. [Repos Used For This Project](https://github.com/UTADNCLab/ROS_Voicer/wiki/Repos-Used-for-this-Project)
+3. [Reference Material Downloads](https://github.com/UTADNCLab/ROS_Voicer/wiki/Reference-Material-Downloads)
 
 ## I. Installing Required Software
 1. [Ubuntu 20.04 Focal Fossa Installation and Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Ubuntu-20.04-Focal-Fossa-Installation-and-Setup)
