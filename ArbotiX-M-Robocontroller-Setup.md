@@ -56,7 +56,8 @@ Next, go to **Tools &rarr; Port** and select the USB port for the arm's connecti
 By default in Ubuntu it is **/dev/ttyUSB0**. It can vary in Windows but it will always be in the format **COM#**. Open your device manager to make sure.
 
 Once both are set up, go to **File &rarr; Sketchbook &rarr; Sketches &rarr; ROS **. It should bring up the sketch and its necessary header files.
-To flash, Select the "Verify" button ([x]) and then the Upload button (&rarr;).
+  
+To flash, Select the "Verify" button (:heavy_check_mark:) and then the Upload button (&rarr;).
 Flash that sketch on the board and your ArbotiX-M should be ready to go!
 
 
