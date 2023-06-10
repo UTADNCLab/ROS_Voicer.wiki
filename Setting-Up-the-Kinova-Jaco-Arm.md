@@ -2,9 +2,14 @@ The Kinova Jaco is relatively simple to set up. However there are some pieces of
 
 ## Powering the Jaco
 
-## Installing the Required Packages
+Jaco has a four-pin cylindrical power connector on the rear control panel, under the power switch. It should plug directly into the Clearpath Jackal UGV or other power source.  The UGV's battery is accessible by opening its black metal hatch at the top. It can be removed for external charging. The UGV also has charging ports that can be used to charge it without having to remove the battery pack.
 
 ## Using the kinova_ros Package
+
+Kinova Robotics' kinova_ros package has its own tutorial on how to install it. Here is a link:
+[kinova_ros](https://github.com/Kinovarobotics/kinova-ros)
+
+Once it is installed and the workspace is built, continue with the tutorial here.
 
 Data can be exchanged with the Jaco's microcontroller through several methods. I chose to use the USB B port it has on its control panel. I connected my PC and Jaco with a USB A Male to USB B Male connector.
 
