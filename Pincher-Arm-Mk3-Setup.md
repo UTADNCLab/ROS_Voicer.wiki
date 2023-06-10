@@ -4,9 +4,6 @@ Assuming the Arbotix-M board is now set up, let's move on to setting up the pinc
 
 The arm's official name is the **Pincher MK3 5 DOF Robotic Arm.** It consists of 5 Dynamixel AX-12+ servo motors and comes with a base that is attachable to the front of the turtlebot. The servos come with serial cables that are connected to one of two serial ports on the servo. They are designed to "daisy-chain" with other servos. Therefore, only the base servo needs to be connected to the microcontroller for all of them to receive commands.
 
-![image](https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/b397ceb2-4298-4cbb-b98d-adac341a4657)
-
-
 # Setting the Arm Up for Use
 
 ## Setting the IDs
@@ -72,6 +69,30 @@ We will publish to them in the following way:
 Joint states are in radians when publishing to these topics. Here are the joint limits:
 
 #### Arm Limits (rad), (rad/s)
+
+**NOTE: I always use 0.5 rad/s as the velocity since other speeds seem too fast. Use higher speeds at your own risk.**
+##### 1 - Arm Shoulder Pan Joint
+- Lower: -2.617
+- Upper: 2.617
+- Velocity: 1.571
+##### 2 - Arm Shoulder Lift Joint
+- Lower: -2.3
+- Upper: 2.3
+- Velocity: 1.571
+##### 3 - Arm Elbow Flex Joint
+- Lower: -2.42
+- Upper: 2.38
+- Velocity: 1.571
+##### 4 - Arm Wrist Flex Joint
+- Lower: -1.72
+- Upper: 1.68
+- Velocity: 1.571
+##### 5 - Gripper Joint
+- Lower: -3.14
+- Upper: 3.15
+- Velocity: 1
+
+
 
 
 
