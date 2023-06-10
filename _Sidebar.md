@@ -9,7 +9,7 @@
 2. [ROS Noetic Installation and Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/ROS-Noetic-Installation-and-Setup)
 
 ## The PhantomX Pincher Arm 
-[Arbotix-M Robocontroller Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Arbotix-M-Robocontroller-Setup)
+[Arbotix-M Robocontroller Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Arbotix-M-Robocontroller-Setup)  
 [Pincher Arm Mk3 Setup](https://github.com/UTADNCLab/ROS_Voicer/wiki/Pincher-Arm-Mk3-Setup)
 
 ## The Kinova Jaco2 Arm
