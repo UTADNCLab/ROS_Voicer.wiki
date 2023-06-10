@@ -8,4 +8,18 @@ The arm's official name is the **Pincher MK3 5 DOF Robotic Arm.** It consists of
 
 ## Setting the IDs
 
-The Dynamixel servos each have an assigned ID that allows th
+The Dynamixel servos each have an assigned ID that allows the board to differentiate between them and send commands to the proper servos. This needs to be set up before use; if not set up conflicts can arise that will prevent data flow.
+
+First, make sure the USB-to-TTL Connector is plugged in to both the computer and ArbotiX-M board respectively.
+
+Next, open a new shell and begin the arbotix_terminal program:
+
+    arbotix_terminal
+
+The terminal should intitialize. Type `ls` to see the ID of the currently connected servos. By default they are all assigned an ID of 1. To fix this, connect only one servo to the board and assign its ID by typing this command:
+
+    mv [current-ID] [new-ID]
+
+So for example if you want to change an ID from 1 to 2:
+
+    mv 1 2
