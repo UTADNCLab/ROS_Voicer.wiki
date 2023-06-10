@@ -1,6 +1,10 @@
 The Kinova Jaco is relatively simple to set up. However there are some pieces of code that may be deprecated in the most current versions of software.
 
 ## Powering the Jaco
+![jacopic](https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/16ddced4-4e1f-48a4-a809-fb67255a50b9)
+
+
+
 
 Jaco has a four-pin cylindrical power connector on the rear control panel, under the power switch. It should plug directly into the Clearpath Jackal UGV or other power source.  The UGV's battery is accessible by opening its black metal hatch at the top. It can be removed for external charging. The UGV also has charging ports that can be used to charge it without having to remove the battery pack.
 
