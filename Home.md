@@ -1,1 +1,2 @@
-Welcome to the ROS_Voicer wiki!
+Welcome to the ROS_Voicer wiki! 
+This wiki was created to supplement the .readme file for the ROS_Voicer repository. I wanted the tutorial to be comprehensive, but some topics were way too extensive for them to all fit in the .readme. This should provide everything you need to know to get the projects working, and it is continuously being updated as I work on them! Take a look at the Table of Contents on the right to navigate the pages. 
