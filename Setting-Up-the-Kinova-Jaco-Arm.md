@@ -31,8 +31,11 @@ launch the arm bringup launch and the MoveIt! launch file:
 
 From here, you can launch the voice command script if you like, but if you would like to test Jaco control with MoveIt!, read on.
 
+## Testing Jaco Control with MoveIt!
+
 The 2nd launch file should have launched the MoveIt! RViz instance. In the Joint States tab or just by dragging the end effector around in the 3D visualization, try making new goal poses for Jaco. Once you have a pose you like, select the "Planning" tab, then click "Plan and Execute." Jaco should then move according to the new pose in the movement plan visualized in the 3D model.
 
+## Making Macros in MoveIt! Setup Assistant
 Besides these methods, you can create pre-planned poses and save them as macros in the MoveIt! Setup Assistant module. To bring it up, type the command:
 
     roslaunch moveit_setup_assistant setup_assistant.launch
@@ -41,6 +44,8 @@ In the splash page that appears, select "Edit Existing MoveIt Configuration Pack
 It will then ask for the path to the MoveIt Package. For the Jaco, the config package is found in the following path. Note my workspace is called "jaco_ws."
 
     ~/jaco_ws/src/kinova_ros/kinova_moveit/robot_configs/j2n6s300_moveit_config
+
+![moveitsetupassistant](https://github.com/UTADNCLab/ROS_Voicer/assets/118139822/4af2e491-2aa4-4aec-8a32-86d5ceb3c5dc)
 
 Then Select "Load Files" and select "Robot Poses" in the left navigation pane. Here you can select "Add Pose" to create your own custom pre defined poses to be used by MoveIt!. I created some for the program to save me some coding trouble, but you can add your own and set them accordingly. I have included my config folder in the repo's files if you wish to use my setup.
 
