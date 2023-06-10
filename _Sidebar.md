@@ -20,3 +20,5 @@
 2. [Each Included Turtlebot Python Script Explained](https://github.com/UTADNCLab/ROS_Voicer/wiki/Each-Included-Python-Script-Explained)
 
 ## The Kinova Jaco2 Arm
+
+1. [Setting Up the Kinova Jaco Arm](https://github.com/UTADNCLab/ROS_Voicer/wiki/Setting-Up-the-Kinova-Jaco-Arm)
