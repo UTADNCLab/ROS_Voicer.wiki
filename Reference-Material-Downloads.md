@@ -2,9 +2,9 @@
 
 I have been documenting my research in PowerPoint Presentations and post them here as they are completed.
   
-1. [1st Semester VC Project.pptx](https://github.com/UTADNCLab/ROS_Voicer/files/11546454/1st.Semester.VC.Project.pptx)  
-2. [2nd Semester VC Project.pptx](https://github.com/UTADNCLab/ROS_Voicer/files/11546459/2nd.Semester.VC.Project.pptx)    
-3.[Voice Control of Robot Arm v2](Voice Control of Robot Arm v2 - Carlos Mella-Rijo-compressed.pptx)
+1. [1st Semester VC Project](https://github.com/UTADNCLab/ROS_Voicer/files/11546454/1st.Semester.VC.Project.pptx)  
+2. [2nd Semester VC Project](https://github.com/UTADNCLab/ROS_Voicer/files/11546459/2nd.Semester.VC.Project.pptx)    
+3. [Final Semester PPT](https://github.com/UTADNCLab/ROS_Voicer/FinalSemesterPPT.pptx)
 
 
 ## PDF Files
